@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "baseUrl": "./src",
+    "paths": {
+      "@terminal/*": ["api/*"],
+      "@/*": ["*"]
+    },
+    "allowImportingTsExtensions": true,
+    "noEmit": true
+  }
+}
